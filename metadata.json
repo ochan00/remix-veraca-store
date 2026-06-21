@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Veraca Store",
+  "description": "A high-performance black and yellow service store portal with smooth client uploads and secure worker \u0026 admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
